@@ -1,0 +1,8 @@
+fastapi==0.165.0
+uvicorn==0.55.0
+onnxruntime==1.32.0
+numpy==2.4.6
+tokenizers==0.23.3
+psycopg2-binary==2.9.13
+pgvector==0.5.1
+pydantic==2.14.4
